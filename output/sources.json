@@ -1,17 +1,17 @@
 {
-  "synced_at": "2026-12-23 16:22:51 北京时间",
-  "v2ray_total_nodes": 12,
+  "synced_at": "2026-12-24 16:20:54 北京时间",
+  "v2ray_total_nodes": 17,
   "clash_proxy_count": 0,
   "probe": {
     "enabled": true,
     "timeout_secs": 3,
     "concurrency": 50,
     "v2ray": {
-      "before": 15,
-      "after": 13,
-      "reachable": 12,
-      "unreachable": 2,
-      "unparsed": 1
+      "before": 18,
+      "after": 17,
+      "reachable": 17,
+      "unreachable": 1,
+      "unparsed": 0
     },
     "clash": {
       "before": 0,
@@ -40,23 +40,23 @@
       "format": "v2ray",
       "resolved_url": "https://www.xrayvip.com/free.txt",
       "ok": true,
-      "node_count": 14,
+      "node_count": 17,
       "protocols": [
         [
           "ss",
-          3
-        ],
-        [
-          "vless",
           2
         ],
         [
+          "vless",
+          14
+        ],
+        [
           "vmess",
-          9
+          1
         ]
       ],
       "error": null,
-      "fetched_at": "2026-12-23 16:22:48 北京时间"
+      "fetched_at": "2026-12-24 16:20:50 北京时间"
     },
     {
       "name": "free-nodes",
@@ -67,7 +67,7 @@
       "node_count": 0,
       "protocols": [],
       "error": "no subscription URL matched pattern in free-nodes/v2rayfree README",
-      "fetched_at": "2026-12-23 16:22:48 北京时间"
+      "fetched_at": "2026-12-24 16:20:51 北京时间"
     },
     {
       "name": "nodev2rayn",
@@ -83,7 +83,7 @@
         ]
       ],
       "error": null,
-      "fetched_at": "2026-12-23 16:22:48 北京时间"
+      "fetched_at": "2026-12-24 16:20:51 北京时间"
     }
   ]
 }
