@@ -1,5 +1,5 @@
 {
-  "synced_at": "2026-12-29 17:09:06 北京时间",
+  "synced_at": "2026-12-30 17:00:54 北京时间",
   "v2ray_total_nodes": 16,
   "clash_proxy_count": 0,
   "probe": {
@@ -43,16 +43,20 @@
       "node_count": 18,
       "protocols": [
         [
+          "ss",
+          7
+        ],
+        [
           "vless",
-          11
+          10
         ],
         [
           "vmess",
-          7
+          1
         ]
       ],
       "error": null,
-      "fetched_at": "2026-12-29 17:09:01 北京时间"
+      "fetched_at": "2026-12-30 17:00:51 北京时间"
     },
     {
       "name": "free-nodes",
@@ -63,7 +67,7 @@
       "node_count": 0,
       "protocols": [],
       "error": "no subscription URL matched pattern in free-nodes/v2rayfree README",
-      "fetched_at": "2026-12-29 17:09:02 北京时间"
+      "fetched_at": "2026-12-30 17:00:51 北京时间"
     },
     {
       "name": "nodev2rayn",
@@ -79,7 +83,7 @@
         ]
       ],
       "error": null,
-      "fetched_at": "2026-12-29 17:09:02 北京时间"
+      "fetched_at": "2026-12-30 17:00:51 北京时间"
     }
   ]
 }
